@@ -1,12 +1,3 @@
-# Welcome to the aeromodeling-throw-meter wiki!
-
-## Description
-The ESP module works as a AP (Access Point), you simply need to connect to the sensor using a device with Wifi network and a browser. (Tablet, phone, laptop...)
-![](https://user-images.githubusercontent.com/10426169/60995035-0222ed80-a352-11e9-9545-eb693f143f46.png)
-
-
-First ESP sensor powered is configured as AP and second sensor (if any) remains automatically connected to first sensor.
-
 ## Compile code
 Two files are needed :
 * Wifi_Angle_meter_mma8452_esp01.ino
@@ -17,7 +8,6 @@ Add ESP libraries : Open arduino software and follow instructions from [this pag
 Board options, flash size is usually 512k but can be 1M :
 
 ![](https://user-images.githubusercontent.com/10426169/60995575-0ac7f380-a353-11e9-83b3-751d4ae0cf9e.png)
-
 
 ## Programming
 A [simple USB serial](http://www.icstation.com/esp8266-wifi-module-pinboard-cellphone-computer-wireless-communication-adapter-wifi-board-module-p-8857.html) can be used, need some soldering for a jumper and a push button.
@@ -33,6 +23,7 @@ A small low drop 3.3V regulator is needed here but ESP is tolerant and still wor
 Example using a case in two mirrored parts, MMA8452 in one side and ESP01 in the other side.
 Parts:
 * ESP-01
+* ESP-01 breakout board (beware, ESP module is mounted reversed here and all markings are wrong)
 * MMA8452
 * voltage regulator
 * Lipo battery 1S-200mAh
