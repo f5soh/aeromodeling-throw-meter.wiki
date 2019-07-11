@@ -9,6 +9,12 @@ Board options, flash size is usually 512k but can be 1M :
 
 ![](https://user-images.githubusercontent.com/10426169/60995575-0ac7f380-a353-11e9-83b3-751d4ae0cf9e.png)
 
+Install MMA8452 libraries from [https://github.com/akupila/Arduino-MMA8452](https://github.com/akupila/Arduino-MMA8452): 
+* Download Zip archive (Arduino-MMA8452-master.zip) using the "Clone or Download" button
+* Import library using Sketch menu > Include library > Add .ZIP library
+
+![Import library](https://user-images.githubusercontent.com/10426169/61048129-490bf400-a3e1-11e9-9082-df191c75743b.png)
+
 ## Programming
 A [simple USB serial](http://www.icstation.com/esp8266-wifi-module-pinboard-cellphone-computer-wireless-communication-adapter-wifi-board-module-p-8857.html) can be used, need some soldering for a jumper and a push button.
 Push the button while the USB serial is plugged to the USB port, select serial port to use if needed and finally upload.
@@ -24,9 +30,9 @@ Example using a case in two mirrored parts, MMA8452 in one side and ESP01 in the
 Parts:
 * ESP-01
 * ESP-01 breakout board (beware, ESP module is mounted reversed here and all markings are wrong)
-* MMA8452
-* voltage regulator
-* Lipo battery 1S-200mAh
+* MMA8452 accelerometer sensor
+* Voltage regulator
+* Lipo battery 1S-200mAh (WLToys v911) + connector
 
 ![](https://user-images.githubusercontent.com/10426169/60996169-68107480-a354-11e9-91f6-244d1cb08a6f.JPG)
 
