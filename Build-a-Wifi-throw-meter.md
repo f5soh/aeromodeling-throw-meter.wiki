@@ -22,7 +22,7 @@ Push the button while the USB serial is plugged to the USB port, select serial p
 ## Schematic
 A small low drop 3.3V regulator is needed here but ESP is tolerant and still working with lower voltages.
 
-![ESP angle meter schematic](https://raw.githubusercontent.com/f5soh/aeromodeling-throw-meter/master/Images/Wifi_throw_meter_sch.png)
+![ESP angle meter schematic](https://user-images.githubusercontent.com/10426169/61154364-3501e880-a4ee-11e9-9950-cca7d0811387.png)
 
 ## Build example
 
