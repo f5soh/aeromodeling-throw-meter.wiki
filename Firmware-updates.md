@@ -5,5 +5,5 @@ Open http://debat.local/update, load a firmware file, push the "Upload" button a
 
 # Firmware download
 Here you can find recent firmwares to be loaded:
-* [v0.1](https://github.com/f5soh/aeromodeling-throw-meter/releases/tag/0.1) First release: [Wifi_Angle_meter_mma8452_esp01_464106_v0.1.zip](https://github.com/f5soh/aeromodeling-throw-meter/files/3403622/Wifi_Angle_meter_mma8452_esp01_464106_v0.1.zip)
+* [v0.1](https://github.com/f5soh/aeromodeling-throw-meter/releases/tag/0.1) First release: [Wifi_Angle_meter_mma8452_esp01_464106.bin](https://github.com/f5soh/aeromodeling-throw-meter/releases/download/0.1/Wifi_Angle_meter_mma8452_esp01_464106.bin)
 * ...
