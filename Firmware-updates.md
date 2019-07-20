@@ -1,7 +1,11 @@
 # "Over The Air" updates
 Since [commit 9c556f7](https://github.com/f5soh/aeromodeling-throw-meter/commit/9c556f7cc0776209cb337fc3bbad7e255febaae6) the ESP Angle meter is able to be updated "Over The Air", this means the ESP chip can be closed into the box and updated with a simple file upload using a browser.
 
+Please note the OTA update process need a ESP01 with **1M flash size** (> 2x sketch size)
+
 Open http://debat.local/update, load a firmware file, push the "Upload" button and wait the ESP reboot.
+
+ 
 
 # Firmware download
 Here you can find recent firmwares to be loaded:
