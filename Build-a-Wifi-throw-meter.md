@@ -5,7 +5,9 @@ Two files are needed :
 
 Add ESP libraries : Open arduino software and follow instructions from [this page](http://www.electro-info.ovh/index.php?id=199) (in french)
 
-Board options, flash size is usually 512k but can be 1M :
+Board options, flash size can be 512k or 1M :
+
+If you plan to use ["Over The Air"](https://github.com/f5soh/aeromodeling-throw-meter/wiki/Firmware-updates) updates, a 1M flash size is mandatory.
 
 ![](https://user-images.githubusercontent.com/10426169/60995575-0ac7f380-a353-11e9-83b3-751d4ae0cf9e.png)
 
