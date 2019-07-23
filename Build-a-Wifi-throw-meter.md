@@ -26,7 +26,7 @@ A small low drop 3.3V regulator will be needed here but ESP is tolerant and stil
 
 ![ESP angle meter schematic](https://user-images.githubusercontent.com/10426169/61154364-3501e880-a4ee-11e9-9950-cca7d0811387.png)
 
-ESP support voltage input from 2.5V up to 3.6V allowing a simpler solution in case of Lipo battery: using a diode (1V drop - 1n4148), max voltage is drops from 4.2V to 3.2V.
+ESP support voltage input from 2.5V up to 3.6V allowing a simpler solution in case of Lipo battery: using a diode (1V drop - 1n4148), max voltage went down from 4.2V to 3.2V.
 This also allow voltage monitoring without external components, safer for Lipo battery.
 
 ![Simple schematic](https://user-images.githubusercontent.com/10426169/61754338-05d35d00-adb3-11e9-92db-06afe4c9ebd8.png)
